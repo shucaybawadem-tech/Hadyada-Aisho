@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="so" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aisho — Farriin Gaar Ah</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Shaashadda Soo Dhawaynta (Cinematic Welcome) -->
+    <section id="welcome-screen" class="welcome-overlay" aria-label="Soo dhawaynta Aisho">
+        <div class="welcome-glow"></div>
+        <div class="welcome-content">
+            <p class="subtitle-script">Xusuus iyo dareen qalbi</p>
+            <h1 class="hero-name" aria-label="Aisho">
+                <span class="hero-letter">A</span><span class="hero-letter">i</span><span class="hero-letter">s</span><span class="hero-letter">h</span><span class="hero-letter">o</span>
+            </h1>
+            <p class="welcome-desc">
+                Safar gaaban oo qoraal iyo dareen leh ayaan kuu diyaariyey. Ku fur degganaan, oo qayb walba u qaado Oo u dheeho sida ay tahay.
+            </p>
+            <button id="start-btn" type="button" class="btn-primary">
+                <span>Fur Farriintaada</span>
+                <span class="heart-icon" aria-hidden="true">❤️</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Xakamaynta Sare & Tilmaanta Horumarka (Top Bar + Progress) -->
+    <header id="top-bar" class="top-bar hidden">
+        <div class="top-bar-inner">
+            <div class="brand-mark">Aisho</div>
+            <div class="controls">
+                <span id="progress-label" class="progress-label">0%</span>
+                <button id="music-toggle" type="button" class="icon-btn" aria-label="Daar ama dami muusigga" aria-pressed="false">
+                    <span id="music-icon" aria-hidden="true">🔇</span>
+                    <span id="music-text" class="music-label">Codka</span>
+                </button>
+            </div>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+            <div id="progress-fill" class="progress-fill"></div>
+        </div>
+    </header>
+
+    <!-- Jiheeyaha Hoose (Navigation) -->
+    <nav id="bottom-nav" class="bottom-nav hidden" aria-label="Qaybaha bogga">
+        <a href="#warqadda" class="nav-item active" data-section="warqadda">Warqadda</a>
+        <a href="#sababaha" class="nav-item" data-section="sababaha">Sababaha</a>
+        <a href="#hadiyadda" class="nav-item" data-section="hadiyadda">Sirta</a>
+        <a href="#erayo" class="nav-item" data-section="erayo">Erayo</a>
+        <a href="#gebogebo" class="nav-item" data-section="gebogebo">Annaga</a>
+    </nav>
+
+    <!-- Qaybta Nuxurka Weyn (Main Experience) -->
+    <main id="main-experience" class="main-container hidden">
+
+        <!-- 1. WARQADDA JACAYLKA -->
+        <section id="warqadda" class="section-block fade-in-section">
+            <div class="section-header">
+                <span class="section-tag">Qaybta Koowaad</span>
+                <h2>Warqad Adiga Kuu Gaar Ah Aisho
+                </h2>
+                <p class="section-hint">Taabo baqshadda si aad u furto warqadda ku dhex jirta</p>
+            </div>
+
+            <div class="envelope-container">
+                <div id="envelope" class="envelope" role="button" tabindex="0" aria-label="Fur warqadda Aisho">
+                    <div class="envelope-back"></div>
+                    <div class="letter-sheet-in-envelope" aria-hidden="true">
+                        <span class="preview-script">Aisho...</span>
+                        <span class="preview-lines"></span>
+                    </div>
+                    <div class="envelope-pocket"></div>
+                    <div class="envelope-flap"></div>
+                    <div class="wax-seal" id="wax-seal">A</div>
+                </div>
+            </div>
+
+            <article id="full-letter" class="letter-paper hidden" aria-live="polite">
+                <div class="letter-meta-row">
+                    <span class="letter-date">Ku socota: Aisho Abdirahman Abdulaahi Abdi Ali Boos </span>
+                    <button id="toggle-letter-btn" type="button" class="btn-ghost-sm">Xir warqadda</button>
+                </div>
+                <h3 class="letter-salutation">Aisho qaali,</h3>
+                <div class="letter-body">
+                    <p class="letter-para">
+                        Mararka qaar erayadu ma wada cabbiri karaan qiimaha uu qof ku yeesho noloshaada, balse maanta waxaan jeclaystay inaan qoraal ku muujiyo dareen dhab ah oo adiga kugu saabsan.
+                    </p>
+                    <p class="letter-para">
+                        Tan iyo markii aad nolosheyda kusoo biirtay, wax badan ayaa si wanaagsan  iskaga kay  beddelay. Waxaad noloshayda kusoo dadhay xasillooni maskaxeed, farxad aan iska -yeelyeelayn , iyo dareen qoto dheer oo ah qanacsanaan aanan hore ugu Heysan cid kalleba.
+                    </p>
+                    <p class="letter-para">
+                        Waxa kugu gaarka ah ma aha oo keliya sida qurxan ee muuqaagu yahay, ee waa qalbigaaga daacada ah, dabeecaddaada miisaaman , iyo sida aad mar walba dadka kuu dhow ugu muujiso dareen ah inay qiimo leeyihiin. Joogitaankaagu wuxuu maalmaha adag ka dhigaa kuwo la ilaawo.
+                    </p>
+                    <p class="letter-para">
+                        Waxaan rabaa inaad si cad u ogaato qaddarinta iyo ixtiraamka aan kuu hayo. Waxaad tahay qof naadir ah, waxaana nasiib leh qofkii hela kalsoonidaada iyo naxariistaada.
+                    </p>
+                </div>
+                <div class="letter-signoff">
+                    <p>Ka timi Qalbi Daacada,</p>
+                    <p class="signature">Qofka mar walba ku qaddariya</p>
+                </div>
+            </article>
+        </section>
+
+        <hr class="divider">
+
+        <!-- 2. WAXYAABAHA AAN KUGU JECLAHAY -->
+        <section id="sababaha" class="section-block fade-in-section">
+            <div class="section-header">
+                <span class="section-tag">Qaybta Labaad</span>
+                <h2>Waxyaabaha Aan Kugu Jeclahay</h2>
+                <p class="section-hint">Taabo kaar kasta si aad u rogto oo aad u akhrido dareenka ku qarsoon</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="love-card card-style-1" tabindex="0" role="button" aria-pressed="false">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <span class="card-num">01</span>
+                            <h3>Degganaantaada</h3>
+                            <span class="tap-indicator">Taabo halkan</span>
+                        </div>
+                        <div class="card-back">
+                            <p>Marka aad hadlayso ama aad agtayda joogto, waxaan helaa Xasilooni iyo deggenaan. Waxaad tahay meesha ay Naftu ku nasato markii ay daasho(My safe Place).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="love-card card-style-2" tabindex="0" role="button" aria-pressed="false">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <span class="card-num">02</span>
+                            <h3>Akhlaaqdaadaa</h3>
+                            <span class="tap-indicator">Taabo halkan</span>
+                        </div>
+                        <div class="card-back">
+                            <p>Waxaa tahay qof Allah diin iyo Akhlaaqba siiyay, Waad ka hanuunsantahay ood ka wanaag badantahay Hablaha Eynigaa ah, taasoo ani igu dhiirisa inaan ku dedaalo Diinteyda.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="love-card card-style-3" tabindex="0" role="button" aria-pressed="false">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <span class="card-num">03</span>
+                            <h3>Naxariistaada</h3>
+                            <span class="tap-indicator">Taabo halkan</span>
+                        </div>
+                        <div class="card-back">
+                            <p>Qalbigaaga naxariista badan iyo sida aad u dareento dadka kale waxay muujineysaa gobannimodaada dhabta ah. Waxaad leedahay dareen Naxariiseed Oo Aan Sinaba  loo jili karin.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="love-card card-style-4" tabindex="0" role="button" aria-pressed="false">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <span class="card-num">04</span>
+                            <h3>Fahamkaaga</h3>
+                            <span class="tap-indicator">Taabo halkan</span>
+                        </div>
+                        <div class="card-back">
+                            <p>Waa arrin dhif ah in qof ku fahmo adigoon hadal badan isticmaalin. Garaadkaaga iyo sida aad u dhuuxdo waxyaabaha waa mid aan aad ula Dhacay.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="love-card card-style-5" tabindex="0" role="button" aria-pressed="false">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <span class="card-num">05</span>
+                            <h3>Daacadnimadaada</h3>
+                            <span class="tap-indicator">Taabo halkan</span>
+                        </div>
+                        <div class="card-back">
+                            <p>Waxaad tahay qof dhab ah oo aan is-qarin. Hadalkaaga iyo ficilkaaguba waa ay isleeyihiin, Taasoo isiisa kalsooni iyo Daacadnimo Aan Ku xasilo.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="love-card card-style-6" tabindex="0" role="button" aria-pressed="false">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <span class="card-num">06</span>
+                            <h3>Joogitaankaaga</h3>
+                            <span class="tap-indicator">Taabo halkan</span>
+                        </div>
+                        <div class="card-back">
+                            <p>Inaad nolosheyda qayb ka tahay waa waxan ALLAH uga mahadnaqo si joogto ah. Xitaa marka aan ka hadlayno waxyaabo caadi ah, joogitaankaagu wuxuu siiyaa Arimahaa oo u yeelaa qiimo dheeraad ah.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- 3. FARRIIN GAAR AH -->
+        <section id="hadiyadda" class="section-block fade-in-section">
+            <div class="section-header">
+                <span class="section-tag">Qaybta Saddexaad</span>
+                <h2>Farriin Gaar Ah</h2>
+                <p class="section-hint">Sanduuqan yar waxaa ku duugan farriin gaar ah oo adiga kugu socota. Fur si aad u aragto.</p>
+            </div>
+
+            <div class="gift-box-wrapper">
+                <div id="gift-box" class="gift-box" role="button" tabindex="0" aria-label="Fur sanduuqa farriinta gaarka ah">
+                    <div class="gift-lid">
+                        <div class="gift-bow"></div>
+                    </div>
+                    <div class="gift-body">
+                        <span class="gift-ribbon-v" aria-hidden="true"></span>
+                        <span class="gift-prompt">Taabo si aad u furto</span>
+                    </div>
+                </div>
+
+                <div id="secret-message" class="secret-reveal hidden" aria-live="polite">
+                    <div class="glow-card">
+                        <span class="secret-badge">Farriin Qalbi</span>
+                        <h3>Aisho,</h3>
+                        <p>
+                            Wax kasta oo noloshayda iyo taada  iska beddela, waxaan rabaa inaad xasuusato inaad leedahay qof si dhab ah kuu garab taagan, ku dhegaysta, kuna farxa marka aad horumar gaadho. Qiimahaad agtayda kuleedahay ma aha mid ku xiran waqti kooban.
+                        </p>
+                        <button id="close-gift-btn" type="button" class="btn-ghost-sm">Xir sanduuqa</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- 4. ERAYO AAN KUU HAYO -->
+        <section id="erayo" class="section-block fade-in-section">
+            <div class="section-header">
+                <span class="section-tag">Qaybta Afraad</span>
+                <h2>Erayo Aan Kuu Hayo</h2>
+                <p class="section-hint">Afar eray oo xambaarsan dareen kala duwan</p>
+            </div>
+
+            <div class="quotes-container">
+                <div class="quote-display">
+                    <span id="quote-mood" class="quote-mood">Qaddarin</span>
+                    <p id="quote-text" class="quote-text" aria-live="polite">
+                        "Quruxda dhabta ah Ee Lamaane  waa marka uu qofku kugu soo kordhiyo degganaan aanad cid kale ka helin."
+                    </p>
+                </div>
+
+                <div id="quote-dots" class="quote-dots" role="tablist" aria-label="Dooro farriin">
+                    <button type="button" class="quote-dot active" data-index="0" aria-label="Farriinta 1aad"></button>
+                    <button type="button" class="quote-dot" data-index="1" aria-label="Farriinta 2aad"></button>
+                    <button type="button" class="quote-dot" data-index="2" aria-label="Farriinta 3aad"></button>
+                    <button type="button" class="quote-dot" data-index="3" aria-label="Farriinta 4aad"></button>
+                </div>
+
+                <div class="quote-controls">
+                    <button id="prev-quote" type="button" class="btn-outline" aria-label="Farriinta hore">← Hore</button>
+                    <span id="quote-counter" class="quote-counter">1 / 4</span>
+                    <button id="next-quote" type="button" class="btn-outline" aria-label="Farriinta xigta">Xiga →</button>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- 5. ANIGA IYO ADIGA -->
+        <section id="gebogebo" class="section-block closing-section fade-in-section">
+            <div class="closing-content">
+                <span class="section-tag">Gebogebo</span>
+                <h2>Aniga Iyo Adiga</h2>
+                <p class="closing-text">
+                    Noloshu waxay yeelataa dhadhan gaar ah marka aad hesho qof aad si dhab ah u qaddariso, isaguna ku fahmo adigoon is-ku Qeexin. Waxaan u mahadcelinayaa ALLAHA saamaxay waqtiga aan wada qaadanno, wada-hadalladeenna, iyo xusuusaha quruxda badan ee aan wada dhisayno.
+                </p>
+                <p class="closing-text">
+                    Waxaan kuu rajaynayaa farxad, degganaan, caafimaad qab, iyo in dhammaan himilooyinkaaga ay kuu hirgalaan.
+                </p>
+                <div class="final-dedication">
+                    <span>FOREVER YOU,</span>
+                    <h2 id="final-name" class="final-name">Aisho ❤️</h2>
+                </div>
+
+                <button id="replay-btn" type="button" class="btn-secondary">
+                    <span>Dib u bilow booqashada</span>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Muusigga gadaal ka shidmaya marka la furo (wuxuu ahaanayaa dami ilaa la taabto) -->
+    <!-- Si aad u isticmaasho fayl muusig ah oo ku jira galka mashruuca, beddel src-ga tusaale: src="music.mp3" -->
+    <audio id="bg-music" loop preload="none">
+        <source src="WhatsApp Audio 2026-12-15 at 13.32.00.mpeg" type="audio/mpeg">
+    </audio>
+
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
